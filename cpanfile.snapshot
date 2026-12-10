@@ -12,6 +12,46 @@ DISTRIBUTIONS
       perl 5.008001
       strict 0
       warnings 0
+  Cpanel-JSON-XS-4.83
+    pathname: R/RU/RURBAN/Cpanel-JSON-XS-4.83.tar.gz
+    provides:
+      Cpanel::JSON::XS 4.83
+      Cpanel::JSON::XS::Boolean 4.83
+      Cpanel::JSON::XS::Type 4.83
+    requirements:
+      Carp 0
+      Config 0
+      Encode 1.9801
+      Exporter 0
+      ExtUtils::MakeMaker 0
+      Pod::Text 2.08
+      XSLoader 0
+      overload 0
+      strict 0
+      warnings 0
+  Devel-NYTProf-6.16
+    pathname: J/JK/JKEENAN/Devel-NYTProf-6.16.tar.gz
+    provides:
+      Devel::NYTProf 6.16
+      Devel::NYTProf::Apache 6.16
+      Devel::NYTProf::Constants undef
+      Devel::NYTProf::Core 6.16
+      Devel::NYTProf::Data 6.16
+      Devel::NYTProf::FileHandle undef
+      Devel::NYTProf::FileInfo undef
+      Devel::NYTProf::ReadStream 6.16
+      Devel::NYTProf::Reader 6.16
+      Devel::NYTProf::Run undef
+      Devel::NYTProf::SubCallInfo undef
+      Devel::NYTProf::SubInfo undef
+      Devel::NYTProf::Util 6.16
+    requirements:
+      ExtUtils::MakeMaker 0
+      File::Which 1.09
+      Getopt::Long 0
+      JSON::MaybeXS 0
+      List::Util 0
+      XSLoader 0
   ExtUtils-Depends-0.8002
     pathname: E/ET/ETJ/ExtUtils-Depends-0.8002.tar.gz
     provides:
@@ -40,6 +80,25 @@ DISTRIBUTIONS
       POSIX 0
       strict 0
       warnings 0
+  File-Which-1.27
+    pathname: P/PL/PLICEASE/File-Which-1.27.tar.gz
+    provides:
+      File::Which 1.27
+    requirements:
+      ExtUtils::MakeMaker 0
+      base 0
+      perl 5.006
+  JSON-MaybeXS-1.004008
+    pathname: E/ET/ETHER/JSON-MaybeXS-1.004008.tar.gz
+    provides:
+      JSON::MaybeXS 1.004008
+    requirements:
+      Carp 0
+      Cpanel::JSON::XS 4.38
+      ExtUtils::MakeMaker 0
+      JSON::PP 2.27300
+      Scalar::Util 0
+      perl 5.006
   bareword-filehandles-0.007
     pathname: I/IL/ILMARI/bareword-filehandles-0.007.tar.gz
     provides:

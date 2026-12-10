@@ -7,3 +7,7 @@ requires 'Getopt::Long';
 requires 'Module::Load';
 requires 'Pod::Usage';
 requires 'Test::More';
+
+on 'develop' => sub {
+    requires 'Devel::NYTProf';
+};
